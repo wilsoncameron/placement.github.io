@@ -438,7 +438,7 @@
   font-size: 1rem;
   position: relative;
   text-align: left;
-  top: 25%;
+  top: 15%;
   left: 5%;
 }
 @media only screen and (min-width: 834px) {
@@ -464,7 +464,7 @@
   position: absolute;
   display: none;
   z-index: 1;
-  top: 10%;
+  top: 20%;
 }
 .links a span.bottomlinks {
   background: yellow;

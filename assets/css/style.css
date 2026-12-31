@@ -464,7 +464,7 @@
   position: absolute;
   display: none;
   z-index: 1;
-  top: 20%;
+  top: 10%;
 }
 .links a span.bottomlinks {
   background: yellow;
@@ -537,33 +537,21 @@ iframe:focus-visible {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-
-  #archive {
-  height: auto;
-  min-height: 100vh;
-  overflow: visible;
-  box-sizing: border-box;
-  margin-right: 0;
-  padding-right: 5%;
 }
 
-#archive .links {
+/* Keep the "Selected Work" header above the list, not on top of it. */
+#archive {
+  padding-top: 5vh;
+}
+#archive p.topleft {
   position: relative;
   top: auto;
-  left: 5%;
-  box-sizing: border-box;
-  max-width: 90%;
+  left: auto;
+  margin: 0 0 4vh 5%;
+  padding: 0;
 }
-
-#archive .layer + .links {
-  margin-top: 15vh;
-}
-
-/* Keep hover images inside the browser window */
-#archive .links a span img {
-  max-width: min(300px, 38vw);
-  height: auto;
-}
+#archive .links {
+  top: 0;
 }
 
 /*# sourceMappingURL=style.css.map */
